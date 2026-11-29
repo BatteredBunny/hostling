@@ -53,14 +53,6 @@ type oauthEnv struct {
 
 func newOauthEnv(t *testing.T) *oauthEnv {
 	t.Helper()
-	// Make sure env based init can't enable/replace the fake providers
-	for _, k := range []string{
-		"GITHUB_CLIENT_ID", "GITHUB_SECRET",
-		"OPENID_CONNECT_CLIENT_ID", "OPENID_CONNECT_CLIENT_SECRET", "OPENID_CONNECT_DISCOVERY_URL",
-	} {
-		t.Setenv(k, "")
-	}
-
 	ts := newTestServer(t)
 	env := &oauthEnv{
 		testServer: ts,

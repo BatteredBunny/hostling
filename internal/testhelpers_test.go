@@ -36,6 +36,13 @@ func newTestServer(t *testing.T, opts ...func(*Config)) *testServer {
 	t.Helper()
 	gin.SetMode(gin.TestMode)
 	t.Setenv("INITIAL_REGISTER_TOKEN", testInitialToken)
+	// Make sure env based init can't enable real providers
+	for _, k := range []string{
+		"GITHUB_CLIENT_ID", "GITHUB_SECRET",
+		"OPENID_CONNECT_CLIENT_ID", "OPENID_CONNECT_CLIENT_SECRET", "OPENID_CONNECT_DISCOVERY_URL",
+	} {
+		t.Setenv(k, "")
+	}
 
 	dir := t.TempDir()
 	c := Config{

@@ -56,7 +56,7 @@ func TestAstroPagesAndAccess(t *testing.T) {
 	for _, page := range appPages {
 		for _, client := range []*testClient{admin, user, anon} {
 			status, body := client.get(page)
-			if status != http.StatusOK || !strings.Contains(body, "astro-island") {
+			if status != http.StatusOK || !strings.Contains(body, `<div id="app"`) {
 				t.Errorf("%s was not the Astro app shell: %d", page, status)
 			}
 			if strings.Contains(body, "hostling-runtime-head") ||

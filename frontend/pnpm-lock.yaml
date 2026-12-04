@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@lucide/solid':
-        specifier: ^1.81.0
-        version: 1.81.0(solid-js@2.0.4)
+        specifier: ^1.82.0
+        version: 1.82.0(solid-js@2.0.4)
       '@solidjs/web':
         specifier: ^2.0.4
         version: 2.0.4(solid-js@2.0.4)
@@ -595,8 +595,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lucide/solid@1.81.0':
-    resolution: {integrity: sha512-aviP9glz9JShIifWMobv0T/JbJRmpysWBbYtPuHrKsDgPObmgU8+8guOutdYsLHbWmcU9OsIUkxAD2f+NLt3dg==}
+  '@lucide/solid@1.82.0':
+    resolution: {integrity: sha512-PihnBO+0zfzN7aeMoZSspaVbAgAkR0litMjm/KIgIfDPncjmUkh62eTrwMtgicZwdLfxZ6wzU4Ci5LC8A7cADA==}
     peerDependencies:
       solid-js: ^2.0.0-rc.0
 
@@ -3326,7 +3326,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lucide/solid@1.81.0(solid-js@2.0.4)':
+  '@lucide/solid@1.82.0(solid-js@2.0.4)':
     dependencies:
       solid-js: 2.0.4
 

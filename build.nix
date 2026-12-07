@@ -63,7 +63,7 @@ buildGoLatestModule {
 
   checkFlags = [ "-trimpath" ];
 
-  vendorHash = "sha256-AJLZd7KmQXvlIJCrLb69bW909gwkp1Igv8RYBiobAJI=";
+  vendorHash = "sha256-pa11BSji/cQ7WXzva5lEDuu4PBhDDmrZMuD2CZehXMM=";
 
   prePatch = ''
     mkdir -p ./public/dist

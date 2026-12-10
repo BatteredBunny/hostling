@@ -17,7 +17,7 @@
     "screenshots": "pnpm build:demo && playwright test"
   },
   "dependencies": {
-    "@lucide/solid": "^1.82.0",
+    "@lucide/solid": "^1.87.0",
     "@solidjs/web": "^2.0.4",
     "astro": "^7.4.14",
     "solid-js": "^2.0.4"

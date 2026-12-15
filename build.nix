@@ -28,7 +28,7 @@ let
       inherit version pnpm;
       src = ./frontend;
       fetcherVersion = 5;
-      hash = "sha256-uuZbyFmiaHi6o/o47wyTY5eYoTZM2m04ig/9a8eqpyw=";
+      hash = "sha256-ZQQJBQYmsDAM3+zUxrpR2IIOoyE2B53oe+alwH6VKZ8=";
     };
 
     postBuild = ''

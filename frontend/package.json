@@ -19,7 +19,7 @@
   "dependencies": {
     "@lucide/solid": "^1.82.0",
     "@solidjs/web": "^2.0.5",
-    "astro": "^7.4.14",
+    "astro": "^7.5.1",
     "solid-js": "^2.0.5"
   },
   "devDependencies": {
